@@ -474,6 +474,14 @@ The tile url can also include an auth token, that will be filled out from the Au
 For details on creating an account and auth token for stadia map choices please see https://docs.stadiamaps.com/  
 For details on creating an account and auth token for mapy map choices please see https://developer.mapy.com/rest-api-mapy-cz/api-key/
 
+Security Note: Image requests (makeImageRequest) are routed through Garmin’s cloud servers to convert map tiles for your watch, meaning your {authToken} is passed in the URL through Garmin's proxy. Use a restricted, read-only token if possible. 
+
+Details: 
+
+https://forums.garmin.com/developer/connect-iq/f/discussion/382118/no-solution-to-transfer-jpg-png-image-from-companion-app-to-the-watch-app/1821231  
+https://forums.garmin.com/developer/connect-iq/f/discussion/303994/makeimagerequest-additional-headers-and-svgs/1861314  
+https://forums.garmin.com/developer/connect-iq/f/discussion/406865/return-404-when-using-communications-makeimagerequest-with-this-url-https-tile-openstreetmap-org-15-16924-11672-png/1913379  
+
 ### Tile Size
 
 Tile size should be a multiple of Scaled Tile Size for best results. The tile size in pixels loaded from the companion app or other source. Should be equal to Scaled Tile Size if using a template url. Will be ignored if using a templated url.  
